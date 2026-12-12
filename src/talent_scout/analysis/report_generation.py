@@ -337,7 +337,7 @@ def generate_market_brief(
         skill_result = extract_skills_from_postings(
             postings=unique_postings,
             model=build_skill_extraction_model(),
-            batch_size=10,
+            batch_size=20,
         )
 
     else:

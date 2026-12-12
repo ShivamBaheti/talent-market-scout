@@ -80,7 +80,7 @@ talent-market-scout/
 
 ### 1. Clone the repository
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+    git clone https://github.com/ShivamBaheti/talent-market-scout.git
     cd talent-market-scout
 
 ### 2. Create a virtual environment
@@ -171,3 +171,37 @@ See `samples/ambiguous_request/`.
 ## License
 
 To be decided.
+
+## Web Application
+
+The project includes a Streamlit interface with two operating modes.
+
+### Offline Demo Mode
+
+The default mode replays the two recorded sample executions included in the repository.
+
+- Clear hiring request demonstration.
+- Ambiguous request and recorded clarification demonstration.
+- Market brief visualisation.
+- JSON and Markdown downloads.
+- No external API requests or API credentials required.
+
+Run locally:
+
+    streamlit run app.py
+
+### Live Research Mode
+
+Live mode executes the LangGraph agent using Gemini and Adzuna.
+
+Set `APP_MODE=live` and configure the required API credentials through environment variables or the hosting platform's secrets manager.
+
+Live research depends on available API quotas and credentials.
+
+### Deployment
+
+The Streamlit application is deployed using Streamlit Community Cloud.
+
+Entrypoint: `app.py`
+
+Default deployment mode: `demo`

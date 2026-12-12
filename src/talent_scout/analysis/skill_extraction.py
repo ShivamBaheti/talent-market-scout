@@ -23,6 +23,9 @@ from talent_scout.analysis.market_analysis import (
 SKILL_ALIASES = {
     "postgres": "PostgreSQL",
     "postgresql": "PostgreSQL",
+    "agile methodologies": "Agile",
+    "agile methodology": "Agile",
+    "agile": "Agile",
 
     "excel": "Microsoft Excel",
     "ms excel": "Microsoft Excel",
