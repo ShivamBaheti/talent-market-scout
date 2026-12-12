@@ -1,0 +1,86 @@
+{
+    "demand": {
+        "retrieved_postings": 20,
+        "recent_postings_30d": 20,
+        "top_employers": [
+            {
+                "employer": "Trigent Software Private Limited",
+                "posting_count": 5
+            },
+            {
+                "employer": "Smiths Detection",
+                "posting_count": 2
+            },
+            {
+                "employer": "Texas Instruments",
+                "posting_count": 2
+            },
+            {
+                "employer": "Cisco",
+                "posting_count": 2
+            },
+            {
+                "employer": "TE Connectivity",
+                "posting_count": 1
+            }
+        ]
+    },
+    "compensation": {
+        "currency": "INR",
+        "period": null,
+        "employer_disclosed_postings": 5,
+        "predicted_salary_postings": 0,
+        "disclosure_share_percent": 25.0,
+        "comparable_sample_size": 0,
+        "minimum": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "maximum": null,
+        "comparability_note": "Salary amounts were disclosed in INR, but their pay period was unavailable. Annual/monthly/hourly compensation cannot be established, so percentiles were not calculated."
+    },
+    "skill_extraction_coverage": 50.0,
+    "postings_with_extraction": 10,
+    "postings_with_detected_skills": 7,
+    "posting_skill_evidence": {
+        "5993596811": [
+            "agile methodologies"
+        ],
+        "6000046246": [
+            "agile methodologies"
+        ],
+        "6000046248": [
+            "agile methodologies"
+        ],
+        "5988436810": [
+            "APIs",
+            "Python",
+            "SQL",
+            "relational databases",
+            "schema design",
+            "software engineering",
+            "webhooks"
+        ],
+        "5993048211": [
+            "Agile",
+            "Bare Metal",
+            "C",
+            "C++",
+            "Linux",
+            "Python",
+            "embedded software",
+            "secure coding"
+        ],
+        "5994924176": [
+            "C#",
+            "LINQ",
+            "MVVM",
+            "WCF",
+            "WPF",
+            "Web API"
+        ],
+        "5994907441": [
+            "agile methodologies"
+        ]
+    }
+}

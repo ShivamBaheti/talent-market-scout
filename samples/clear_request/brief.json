@@ -1,0 +1,304 @@
+{
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "summary": "Analysis of 20 recent postings in Bangalore reveals demand for Data Analysts across global and local employers including Eurofins GSC IT DC, Smiths Detection, and IBM. SQL and Business Intelligence are the most frequently requested skills, appearing in 15.0% of postings each, followed by Power BI and Data Analytics at 10.0%. Due to missing pay period details across the 2 disclosed compensation records, valid salary percentiles cannot be calculated.",
+    "demand": {
+        "retrieved_postings": 20,
+        "recent_postings_30d": 20,
+        "top_employers": [
+            {
+                "employer": "Eurofins GSC IT DC",
+                "posting_count": 2
+            },
+            {
+                "employer": "Smiths Detection",
+                "posting_count": 2
+            },
+            {
+                "employer": "IBM",
+                "posting_count": 2
+            },
+            {
+                "employer": "India’s first online school",
+                "posting_count": 1
+            },
+            {
+                "employer": "ascendion",
+                "posting_count": 1
+            }
+        ]
+    },
+    "compensation": {
+        "currency": "INR",
+        "period": null,
+        "employer_disclosed_postings": 2,
+        "predicted_salary_postings": 0,
+        "disclosure_share_percent": 10.0,
+        "comparable_sample_size": 0,
+        "minimum": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "maximum": null,
+        "comparability_note": "Salary amounts were disclosed in INR, but their pay period was unavailable. Annual/monthly/hourly compensation cannot be established, so percentiles were not calculated."
+    },
+    "skills": [
+        {
+            "skill": "Business Intelligence",
+            "posting_count": 3,
+            "share_percent": 15.0
+        },
+        {
+            "skill": "SQL",
+            "posting_count": 3,
+            "share_percent": 15.0
+        },
+        {
+            "skill": "Data Analytics",
+            "posting_count": 2,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "Power BI",
+            "posting_count": 2,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "AI",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "analytics",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Application Development",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Artificial Intelligence",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Automation",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Credit Risk",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "dashboards",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "data cleaning",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "data engineering",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "data extraction",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "data modeling",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "data modelling",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Data Quality",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "data validation",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Data Validation",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Databricks",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "DAX",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "developing data pipelines",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Expected Credit Loss (ECL) computation",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Ind AS 109",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Intelligent Automation",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "PL/SQL",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Power Query",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "PySpark",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Python",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "regulatory reviews",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "relational databases",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "Risk Analytics",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "SAP",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "SAS",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "statutory audits",
+            "posting_count": 1,
+            "share_percent": 5.0
+        },
+        {
+            "skill": "version control",
+            "posting_count": 1,
+            "share_percent": 5.0
+        }
+    ],
+    "insights": [
+        {
+            "finding": "20 unique job postings were retrieved; 20 were posted within the last 30 days.",
+            "confidence": "Medium",
+            "postings_count": 20,
+            "caveat": "This is an Adzuna indexed sample, not a census of all vacancies."
+        },
+        {
+            "finding": "Employer-disclosed salary information was available in 2 of 20 postings (10.0%).",
+            "confidence": "Low",
+            "postings_count": 2,
+            "caveat": "Salary amounts were disclosed in INR, but their pay period was unavailable. Annual/monthly/hourly compensation cannot be established, so percentiles were not calculated."
+        },
+        {
+            "finding": "Business Intelligence appeared in 3 successfully analysed postings (15.0%).",
+            "confidence": "Low",
+            "postings_count": 3,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "SQL appeared in 3 successfully analysed postings (15.0%).",
+            "confidence": "Low",
+            "postings_count": 3,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "Data Analytics appeared in 2 successfully analysed postings (10.0%).",
+            "confidence": "Low",
+            "postings_count": 2,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "Power BI appeared in 2 successfully analysed postings (10.0%).",
+            "confidence": "Low",
+            "postings_count": 2,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "AI appeared in 1 successfully analysed postings (5.0%).",
+            "confidence": "Low",
+            "postings_count": 1,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        }
+    ],
+    "recommendations": {
+        "suggested_job_title": "Data Analyst",
+        "salary_band": null,
+        "top_skills": [
+            "Business Intelligence",
+            "SQL",
+            "Data Analytics",
+            "Power BI",
+            "AI"
+        ],
+        "rationale": "The exact title 'Data Analyst' is the dominant title across the sample, representing the primary designation used by employers alongside senior variants like 'Senior Data Analyst' and 'Data Analyst II'."
+    },
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "Demand is consistent across technology and consulting employers with 20 postings within 30 days requiring standard analytical tools like SQL and Power BI. However, market competitiveness is purely directional as candidate availability and application rates are unknown. This assessment is directional because candidate supply data is unavailable.",
+    "run_notes": {
+        "questions_asked": [],
+        "answers_received": {},
+        "search_retries": 0,
+        "postings_analysed": 20,
+        "assumptions": [],
+        "data_source": "Adzuna API"
+    },
+    "limitations": [
+        "Adzuna postings are an indexed sample, not a complete census of vacancies or available talent.",
+        "Job descriptions may contain only short snippets; skill frequencies may therefore be undercounted.",
+        "Job-posting volume does not directly measure candidate supply, hiring difficulty or time-to-fill.",
+        "Structured skill extraction succeeded for 20 of 20 postings. 10 postings contained at least one extracted skill. Empty extraction results do not prove that a job requires no skills.",
+        "Fewer than five comparable disclosed salary records were available. No recommended salary band is provided.",
+        "Sample size is limited to 20 postings retrieved over 30 days in Bangalore.",
+        "No comparable salary ranges could be established because pay period details were missing from the disclosed compensation records.",
+        "Skill mentions are thin, with multiple postings containing zero extracted skill tags.",
+        "Candidate supply, application volume, time-to-hire, and fill rates cannot be determined from job postings alone."
+    ]
+}

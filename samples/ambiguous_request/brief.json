@@ -1,0 +1,235 @@
+{
+    "role": "Software Engineer",
+    "location": "Bengaluru",
+    "summary": "The search returned 20 unique postings for Software Engineer in Bengaluru. There is insufficient evidence for a confident market interpretation.",
+    "demand": {
+        "retrieved_postings": 20,
+        "recent_postings_30d": 20,
+        "top_employers": [
+            {
+                "employer": "Trigent Software Private Limited",
+                "posting_count": 5
+            },
+            {
+                "employer": "Smiths Detection",
+                "posting_count": 2
+            },
+            {
+                "employer": "Texas Instruments",
+                "posting_count": 2
+            },
+            {
+                "employer": "Cisco",
+                "posting_count": 2
+            },
+            {
+                "employer": "TE Connectivity",
+                "posting_count": 1
+            }
+        ]
+    },
+    "compensation": {
+        "currency": "INR",
+        "period": null,
+        "employer_disclosed_postings": 5,
+        "predicted_salary_postings": 0,
+        "disclosure_share_percent": 25.0,
+        "comparable_sample_size": 0,
+        "minimum": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "maximum": null,
+        "comparability_note": "Salary amounts were disclosed in INR, but their pay period was unavailable. Annual/monthly/hourly compensation cannot be established, so percentiles were not calculated."
+    },
+    "skills": [
+        {
+            "skill": "agile methodologies",
+            "posting_count": 4,
+            "share_percent": 40.0
+        },
+        {
+            "skill": "Python",
+            "posting_count": 2,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "Agile",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "APIs",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "Bare Metal",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "C",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "C#",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "C++",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "embedded software",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "LINQ",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "Linux",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "MVVM",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "relational databases",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "schema design",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "secure coding",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "software engineering",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "SQL",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "WCF",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "Web API",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "webhooks",
+            "posting_count": 1,
+            "share_percent": 10.0
+        },
+        {
+            "skill": "WPF",
+            "posting_count": 1,
+            "share_percent": 10.0
+        }
+    ],
+    "insights": [
+        {
+            "finding": "20 unique job postings were retrieved; 20 were posted within the last 30 days.",
+            "confidence": "Medium",
+            "postings_count": 20,
+            "caveat": "This is an Adzuna indexed sample, not a census of all vacancies."
+        },
+        {
+            "finding": "Employer-disclosed salary information was available in 5 of 20 postings (25.0%).",
+            "confidence": "Low",
+            "postings_count": 5,
+            "caveat": "Salary amounts were disclosed in INR, but their pay period was unavailable. Annual/monthly/hourly compensation cannot be established, so percentiles were not calculated."
+        },
+        {
+            "finding": "agile methodologies appeared in 4 successfully analysed postings (40.0%).",
+            "confidence": "Low",
+            "postings_count": 4,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "Python appeared in 2 successfully analysed postings (20.0%).",
+            "confidence": "Low",
+            "postings_count": 2,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "Agile appeared in 1 successfully analysed postings (10.0%).",
+            "confidence": "Low",
+            "postings_count": 1,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "APIs appeared in 1 successfully analysed postings (10.0%).",
+            "confidence": "Low",
+            "postings_count": 1,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        },
+        {
+            "finding": "Bare Metal appeared in 1 successfully analysed postings (10.0%).",
+            "confidence": "Low",
+            "postings_count": 1,
+            "caveat": "Skill extraction is limited to the available job-description snippets."
+        }
+    ],
+    "recommendations": {
+        "suggested_job_title": "Software Engineer",
+        "salary_band": null,
+        "top_skills": [
+            "agile methodologies",
+            "Python",
+            "Agile",
+            "APIs",
+            "Bare Metal"
+        ],
+        "rationale": "Retain the requested title until more evidence is available."
+    },
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "A directional assessment is unavailable because the evidence is insufficient. Job postings alone do not establish candidate supply or hiring difficulty. This assessment is directional because candidate supply data is unavailable.",
+    "run_notes": {
+        "questions_asked": [
+            "What specific type of engineer are you looking for?",
+            "Do you mean the entire Karnataka region or a specific city?"
+        ],
+        "answers_received": {
+            "role": "Software Engineer",
+            "location": "Bengaluru"
+        },
+        "search_retries": 0,
+        "postings_analysed": 20,
+        "assumptions": [],
+        "data_source": "Adzuna API"
+    },
+    "limitations": [
+        "Adzuna postings are an indexed sample, not a complete census of vacancies or available talent.",
+        "Job descriptions may contain only short snippets; skill frequencies may therefore be undercounted.",
+        "Job-posting volume does not directly measure candidate supply, hiring difficulty or time-to-fill.",
+        "Structured skill extraction succeeded for 10 of 20 postings. 7 postings contained at least one extracted skill. Empty extraction results do not prove that a job requires no skills.",
+        "Fewer than five comparable disclosed salary records were available. No recommended salary band is provided.",
+        "The LLM narrative could not be generated reliably.",
+        "Processing issue: Batch starting at posting 10 failed: GoogleRateLimitError: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17h20m40.478493453s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '62440s'}]}}",
+        "Processing issue: Narrative attempt 1 failed: GoogleRateLimitError: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17h20m5.557772596s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '62405s'}]}}",
+        "Processing issue: Narrative attempt 2 failed: GoogleRateLimitError: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 17h19m29.808874397s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '62369s'}]}}"
+    ]
+}

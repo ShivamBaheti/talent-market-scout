@@ -1,0 +1,146 @@
+{
+    "postings_total": 5,
+    "postings_with_extraction": 5,
+    "extraction_coverage_percent": 100.0,
+    "skills": [
+        {
+            "skill": "dashboards",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data analysis",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data cleaning",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data extraction",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data models",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data storage",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data systems",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data transformation",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "data validation",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "DAX",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "documentation",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "Managing master data",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "metadata management",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "Mining data",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "Power BI",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "Power Query",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "relational databases",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "reporting",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "reports",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "SQL",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "troubleshooting",
+            "posting_count": 1,
+            "share_percent": 20.0
+        },
+        {
+            "skill": "version control",
+            "posting_count": 1,
+            "share_percent": 20.0
+        }
+    ],
+    "posting_skills": {
+        "5983734064": [
+            "DAX",
+            "Power BI",
+            "Power Query",
+            "SQL",
+            "dashboards",
+            "data extraction",
+            "data models",
+            "data transformation",
+            "data validation",
+            "documentation",
+            "reports",
+            "troubleshooting",
+            "version control"
+        ],
+        "5972370915": [
+            "Managing master data",
+            "Mining data",
+            "data analysis",
+            "data cleaning",
+            "data storage",
+            "data systems",
+            "metadata management",
+            "relational databases",
+            "reporting"
+        ]
+    },
+    "errors": []
+}
