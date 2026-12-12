@@ -5,3 +5,4 @@ pydantic
 python-dotenv
 requests
 pytest
+streamlit==1.68.0
